@@ -1,5 +1,10 @@
 # Change log
 
+## 2026-12-03T17:10:11.972Z
+
+- new: Technical Solutions Engineer at Bugcrowd (Remote - Sydney, Australia)
+- closed: Software Engineer II, Observability at The Trade Desk
+
 ## 2026-11-26T16:45:00.270Z
 
 - new: Senior Data Analyst at Easygo (Melbourne, Australia)

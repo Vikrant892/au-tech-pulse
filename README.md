@@ -7,7 +7,7 @@ from public company hiring feeds several times a day and committed straight back
 to this repository, so the numbers below track the live market without anyone
 touching a keyboard.
 
-**Last updated:** Thu, 03 Dec 2026, 01:31 am (Adelaide time) · run #870
+**Last updated:** Fri, 04 Dec 2026, 03:40 am (Adelaide time) · run #871
 
 ## Right now
 
@@ -15,17 +15,17 @@ touching a keyboard.
 | --- | --- |
 | Open tech roles tracked | **9** |
 | Located in Adelaide or South Australia | **0** |
-| Open to remote within Australia | **3** |
-| Companies hiring | **6** |
+| Open to remote within Australia | **4** |
+| Companies hiring | **5** |
 
 ## By field
 
 ```
 Data Engineering            1  #######.....................
 Machine Learning & AI       0  ............................
-Cyber Security              3  #####################.......
+Cyber Security              4  ############################
 Software Engineering        0  ............................
-Cloud & DevOps              4  ############################
+Cloud & DevOps              3  #####################.......
 Other Tech                  1  #######.....................
 ```
 
@@ -34,11 +34,11 @@ Other Tech                  1  #######.....................
 Open roles tracked across the last 40 runs, oldest on the left. Now 9.
 
 ```
-9 │           ████████████   ██████████████
-  │           ████████████   ██████████████
-  │          ██████████████████████████████
-  │          ██████████████████████████████
-  │          ██████████████████████████████
+9 │          ████████████   ███████████████
+  │          ████████████   ███████████████
+  │         ███████████████████████████████
+  │         ███████████████████████████████
+  │         ███████████████████████████████
 7 │████████████████████████████████████████
   └────────────────────────────────────────
 ```
@@ -48,19 +48,18 @@ Open roles tracked across the last 40 runs, oldest on the left. Now 9.
 | # | Company | Open tech roles |
 | --- | --- | --- |
 | 1 | Easygo | 3 |
-| 2 | Octopus Deploy | 2 |
-| 3 | Bugcrowd | 1 |
+| 2 | Bugcrowd | 2 |
+| 3 | Octopus Deploy | 2 |
 | 4 | Immutable | 1 |
 | 5 | Relevance AI | 1 |
-| 6 | The Trade Desk | 1 |
 
 ## Newest roles
 
 | Role | Company | Location | Field |
 | --- | --- | --- | --- |
+| [Technical Solutions Engineer](https://boards.greenhouse.io/bugcrowd/jobs/8439479?gh_jid=8439479) | Bugcrowd | Remote - Sydney, Australia | Cyber Security |
 | [Senior Data Analyst](https://job-boards.greenhouse.io/easygo/jobs/5309921007) | Easygo | Melbourne, Australia | Data Engineering |
 | [DevOps Support Specialist (Western AU)](https://job-boards.anz.greenhouse.io/octopusdeploy/jobs/4009866201) | Octopus Deploy | Australia | Cloud & DevOps |
-| [Software Engineer II, Observability](https://job-boards.greenhouse.io/thetradedesk/jobs/5302971007) | The Trade Desk | Sydney | Cloud & DevOps |
 | [DevOps Support Engineer (Western AU)](https://job-boards.anz.greenhouse.io/octopusdeploy/jobs/4008870201) | Octopus Deploy | Australia | Cloud & DevOps |
 | [Identity Engineer](https://job-boards.greenhouse.io/easygo/jobs/5274710007) | Easygo | Melbourne, Australia | Cyber Security |
 | [Senior Security Engineer (Product Security)](https://jobs.lever.co/immutable/80353766-d815-497e-bf5f-17594677fcd9) | Immutable | Sydney | Cyber Security |
