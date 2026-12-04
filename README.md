@@ -7,7 +7,7 @@ from public company hiring feeds several times a day and committed straight back
 to this repository, so the numbers below track the live market without anyone
 touching a keyboard.
 
-**Last updated:** Fri, 04 Dec 2026, 08:05 pm (Adelaide time) · run #872
+**Last updated:** Sat, 05 Dec 2026, 07:10 am (Adelaide time) · run #873
 
 ## Right now
 
@@ -34,11 +34,11 @@ Other Tech                  1  #######.....................
 Open roles tracked across the last 40 runs, oldest on the left. Now 10.
 
 ```
-10 │                                       █
-   │                                       █
-   │         ████████████   ████████████████
-   │        ████████████████████████████████
-   │        ████████████████████████████████
+10 │                                      ██
+   │                                      ██
+   │        ████████████   █████████████████
+   │       █████████████████████████████████
+   │       █████████████████████████████████
  7 │████████████████████████████████████████
    └────────────────────────────────────────
 ```
