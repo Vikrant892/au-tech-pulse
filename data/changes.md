@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-04T09:35:19.922Z
+
+- new: Software Engineer II, Observability at The Trade Desk (Sydney)
+
 ## 2026-12-03T17:10:11.972Z
 
 - new: Technical Solutions Engineer at Bugcrowd (Remote - Sydney, Australia)

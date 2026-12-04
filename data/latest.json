@@ -57,7 +57,7 @@
   {
     "id": "lever:immutable:80353766-d815-497e-bf5f-17594677fcd9",
     "company": "Immutable",
-    "title": "Senior Security Engineer (Product Security)",
+    "title": "Senior Product Security Engineer",
     "location": "Sydney",
     "url": "https://jobs.lever.co/immutable/80353766-d815-497e-bf5f-17594677fcd9",
     "category": "Cyber Security",
@@ -97,5 +97,16 @@
     "adelaide": false,
     "remote": false,
     "firstSeen": "2026-10-09T10:22:30.165Z"
+  },
+  {
+    "id": "gh:thetradedesk:5302971007",
+    "company": "The Trade Desk",
+    "title": "Software Engineer II, Observability",
+    "location": "Sydney",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5302971007",
+    "category": "Cloud & DevOps",
+    "adelaide": false,
+    "remote": false,
+    "firstSeen": "2026-12-04T09:35:19.922Z"
   }
 ]
