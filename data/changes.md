@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-15T11:56:59.365Z
+
+- closed: Senior Data Analyst at Easygo
+
 ## 2026-12-04T09:35:19.922Z
 
 - new: Software Engineer II, Observability at The Trade Desk (Sydney)
