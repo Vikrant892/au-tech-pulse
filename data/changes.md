@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-16T05:51:31.642Z
+
+- closed: Software Engineering Manager - Wallet Tribe (Crypto & Fiat) at Easygo
+
 ## 2026-12-15T11:56:59.365Z
 
 - closed: Senior Data Analyst at Easygo
