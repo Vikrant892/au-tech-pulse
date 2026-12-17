@@ -1,5 +1,11 @@
 # Change log
 
+## 2026-12-17T05:38:22.953Z
+
+- new: Senior Application Security Engineer at Culture Amp (Sydney)
+- new: Senior Application Security Engineer at Culture Amp (Melbourne)
+- closed: Senior Product Security Engineer at Immutable
+
 ## 2026-12-16T05:51:31.642Z
 
 - closed: Software Engineering Manager - Wallet Tribe (Crypto & Fiat) at Easygo
