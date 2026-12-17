@@ -7,7 +7,7 @@ from public company hiring feeds several times a day and committed straight back
 to this repository, so the numbers below track the live market without anyone
 touching a keyboard.
 
-**Last updated:** Thu, 17 Dec 2026, 04:08 pm (Adelaide time) · run #897
+**Last updated:** Thu, 17 Dec 2026, 11:20 pm (Adelaide time) · run #898
 
 ## Right now
 
@@ -34,11 +34,11 @@ Other Tech                  0  ............................
 Open roles tracked across the last 40 runs, oldest on the left. Now 9.
 
 ```
-10 │              █████████████████████
-   │              █████████████████████
-   │████████████████████████████████████   █
-   │████████████████████████████████████   █
-   │████████████████████████████████████   █
+10 │             █████████████████████
+   │             █████████████████████
+   │███████████████████████████████████   ██
+   │███████████████████████████████████   ██
+   │███████████████████████████████████   ██
  8 │████████████████████████████████████████
    └────────────────────────────────────────
 ```
@@ -58,8 +58,8 @@ Open roles tracked across the last 40 runs, oldest on the left. Now 9.
 
 | Role | Company | Location | Field |
 | --- | --- | --- | --- |
-| [Senior Application Security Engineer](https://job-boards.greenhouse.io/cultureamp/jobs/8497200) | Culture Amp | Sydney | Cyber Security |
 | [Senior Application Security Engineer](https://job-boards.greenhouse.io/cultureamp/jobs/8497197) | Culture Amp | Melbourne | Cyber Security |
+| [Senior Application Security Engineer](https://job-boards.greenhouse.io/cultureamp/jobs/8497200) | Culture Amp | Sydney | Cyber Security |
 | [Software Engineer II, Observability](https://job-boards.greenhouse.io/thetradedesk/jobs/5302971007) | The Trade Desk | Sydney | Cloud & DevOps |
 | [Technical Solutions Engineer](https://boards.greenhouse.io/bugcrowd/jobs/8439479?gh_jid=8439479) | Bugcrowd | Remote - Sydney, Australia | Cyber Security |
 | [DevOps Support Specialist (Western AU)](https://job-boards.anz.greenhouse.io/octopusdeploy/jobs/4009866201) | Octopus Deploy | Australia | Cloud & DevOps |
