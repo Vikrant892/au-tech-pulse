@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-23T20:34:02.794Z
+
+- closed: Product Security Engineer at Bugcrowd
+
 ## 2026-12-23T05:48:37.140Z
 
 - new: Senior Security Analyst at Culture Amp (Melbourne)
