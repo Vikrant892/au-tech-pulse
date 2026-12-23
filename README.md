@@ -7,13 +7,13 @@ from public company hiring feeds several times a day and committed straight back
 to this repository, so the numbers below track the live market without anyone
 touching a keyboard.
 
-**Last updated:** Wed, 23 Dec 2026, 09:25 am (Adelaide time) · run #917
+**Last updated:** Wed, 23 Dec 2026, 04:18 pm (Adelaide time) · run #918
 
 ## Right now
 
 | Metric | Count |
 | --- | --- |
-| Open tech roles tracked | **9** |
+| Open tech roles tracked | **10** |
 | Located in Adelaide or South Australia | **0** |
 | Open to remote within Australia | **4** |
 | Companies hiring | **6** |
@@ -23,22 +23,22 @@ touching a keyboard.
 ```
 Data Engineering            0  ............................
 Machine Learning & AI       0  ............................
-Cyber Security              5  ############################
+Cyber Security              6  ############################
 Software Engineering        0  ............................
-Cloud & DevOps              4  ######################......
+Cloud & DevOps              4  ###################.........
 Other Tech                  0  ............................
 ```
 
 ## Trend
 
-Open roles tracked across the last 40 runs, oldest on the left. Now 9.
+Open roles tracked across the last 40 runs, oldest on the left. Now 10.
 
 ```
-10 │███████████████
-   │███████████████
-   │████████████████   █████████████████████
-   │████████████████   █████████████████████
-   │████████████████   █████████████████████
+10 │██████████████                         █
+   │██████████████                         █
+   │███████████████   ██████████████████████
+   │███████████████   ██████████████████████
+   │███████████████   ██████████████████████
  8 │████████████████████████████████████████
    └────────────────────────────────────────
 ```
@@ -47,8 +47,8 @@ Open roles tracked across the last 40 runs, oldest on the left. Now 9.
 
 | # | Company | Open tech roles |
 | --- | --- | --- |
-| 1 | Bugcrowd | 2 |
-| 2 | Culture Amp | 2 |
+| 1 | Culture Amp | 3 |
+| 2 | Bugcrowd | 2 |
 | 3 | Octopus Deploy | 2 |
 | 4 | Easygo | 1 |
 | 5 | Relevance AI | 1 |
@@ -58,6 +58,7 @@ Open roles tracked across the last 40 runs, oldest on the left. Now 9.
 
 | Role | Company | Location | Field |
 | --- | --- | --- | --- |
+| [Senior Security Analyst](https://job-boards.greenhouse.io/cultureamp/jobs/8510394) | Culture Amp | Melbourne | Cyber Security |
 | [Senior Application Security Engineer](https://job-boards.greenhouse.io/cultureamp/jobs/8497200) | Culture Amp | Sydney | Cyber Security |
 | [Senior Application Security Engineer](https://job-boards.greenhouse.io/cultureamp/jobs/8497197) | Culture Amp | Melbourne | Cyber Security |
 | [Software Engineer II, Observability](https://job-boards.greenhouse.io/thetradedesk/jobs/5302971007) | The Trade Desk | Sydney | Cloud & DevOps |

@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-23T05:48:37.140Z
+
+- new: Senior Security Analyst at Culture Amp (Melbourne)
+
 ## 2026-12-17T05:38:22.953Z
 
 - new: Senior Application Security Engineer at Culture Amp (Sydney)
