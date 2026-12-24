@@ -11,17 +11,6 @@
     "firstSeen": "2026-12-03T17:10:11.972Z"
   },
   {
-    "id": "gh:cultureamp:8497200",
-    "company": "Culture Amp",
-    "title": "Senior Application Security Engineer",
-    "location": "Sydney",
-    "url": "https://job-boards.greenhouse.io/cultureamp/jobs/8497200",
-    "category": "Cyber Security",
-    "adelaide": false,
-    "remote": false,
-    "firstSeen": "2026-12-17T05:38:22.953Z"
-  },
-  {
     "id": "gh:cultureamp:8497197",
     "company": "Culture Amp",
     "title": "Senior Application Security Engineer",
@@ -33,15 +22,15 @@
     "firstSeen": "2026-12-17T05:38:22.953Z"
   },
   {
-    "id": "gh:cultureamp:8510394",
+    "id": "gh:cultureamp:8497200",
     "company": "Culture Amp",
-    "title": "Senior Security Analyst",
-    "location": "Melbourne",
-    "url": "https://job-boards.greenhouse.io/cultureamp/jobs/8510394",
+    "title": "Senior Application Security Engineer",
+    "location": "Sydney",
+    "url": "https://job-boards.greenhouse.io/cultureamp/jobs/8497200",
     "category": "Cyber Security",
     "adelaide": false,
     "remote": false,
-    "firstSeen": "2026-12-23T05:48:37.140Z"
+    "firstSeen": "2026-12-17T05:38:22.953Z"
   },
   {
     "id": "gh:easygo:5274710007",
